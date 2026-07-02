@@ -13,4 +13,4 @@ jobs:
           git clone --mirror https://github.com/${{ github.repository }}.git repo.git
           cd repo.git
 
-          git push --mirror https://${{ secrets.GITLABUSER }}:${{ secrets.GITLABTOKENT1 }}@https://gitlab.com/royoelen/mdfiver.git
+          git push --mirror https://${{ secrets.GITLABUSER }}:${{ secrets.GITLABTOKENT1 }}@gitlab.com/royoelen/mdfiver.git
